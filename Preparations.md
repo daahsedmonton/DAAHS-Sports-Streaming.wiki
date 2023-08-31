@@ -59,7 +59,6 @@ The brain behind the operation.
 It should look something like this:
 ![Insert Image of Real Setup Here](https://media.discordapp.net/attachments/932470398522654770/1146749528276480121/Untitled_Notebook_2-1.jpg?width=1410&height=912)
 
----
 
 Ready to move on to software and go live? You're all set for capturing those thrilling sports moments! 🚀
 
