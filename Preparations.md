@@ -62,3 +62,7 @@ It should look something like this:
 ---
 
 Ready to move on to software and go live? You're all set for capturing those thrilling sports moments! 🚀
+
+---
+
+## Next up 👉 [[Software Setup]]
