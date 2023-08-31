@@ -1,1 +1,1 @@
-# Next up >> [[Preparations|Preparations]]
+# Next up 👉 [[Preparations|Preparations]]
