@@ -17,3 +17,5 @@ This wiki is a comprehensive collection of documents tailored to guide you throu
 ## Ready to Start? 🚀
 
 Great! Let's dive into the preparations you'll need to make to kickstart your sports streaming journey.
+
+## Next up 👉 [[Preparations]]
