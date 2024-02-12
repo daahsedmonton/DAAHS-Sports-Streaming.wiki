@@ -1,1 +1,0 @@
-Copyright 2024 Dongwoo Kim, Konstantinos Koutsopoulos. All rights reserved.
