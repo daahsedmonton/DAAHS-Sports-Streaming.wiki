@@ -1,7 +1,7 @@
 # A Quick Word
 Hey there! 👋 Welcome to the Advanced Section (Gym Section) of Sports Streaming @ DAAHS
 
-_Quick Note: If you are attempting to stream in the gym, please read the above sections to learn the basics, then come back here!_ 🔎 [[Preparations]]
+_Quick Note: If you are attempting to stream in the gym, please read the above sections to learn the basics, then come back here!_ 🔎 [[2. Preparations]]
 
 ***
 
