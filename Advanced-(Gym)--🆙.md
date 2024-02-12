@@ -14,4 +14,7 @@ By the end of this guide (and with a little practice), you will be a gym genius 
 
 
 ## Ready? ✈️
-Let's jumpstart your skills in Gym Broadcasting, You've got this! 👉 [[Preparations (ADV) 🧳]]
+Let's jumpstart your skills in Gym Broadcasting, You've got this! 👊
+
+
+## Next Up: 👉 [[Preparations (ADV) 🧳]]
