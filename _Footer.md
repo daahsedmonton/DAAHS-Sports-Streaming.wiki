@@ -1,1 +1,1 @@
-Copyright 2023 Dongwoo Kim. All rights reserved.
+Copyright 2024 Dongwoo Kim, Konstantinos Koutsopoulos. All rights reserved.
