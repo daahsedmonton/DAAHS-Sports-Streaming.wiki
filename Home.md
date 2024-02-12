@@ -21,6 +21,6 @@ Great! Let's dive into the preparations you'll need to make to kickstart your sp
 ---
 ## But What about the Gym? 🏋
 Don't know how to work the Gym System? Don't sweat it, we've all been there! 🤝
-Find out in the ➡️ [[Advanced]] Section
+Find out in the ➡️ [[Advanced (Gym)]] Section
 
 ## Next up 👉 [[Preparations]]
