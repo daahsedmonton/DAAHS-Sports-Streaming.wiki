@@ -19,5 +19,8 @@ This wiki is a comprehensive collection of documents tailored to guide you throu
 Great! Let's dive into the preparations you'll need to make to kickstart your sports streaming journey.
 
 ---
+## But What about the Gym? 🏋
+Don't know how to work the Gym System? Don't sweat it, we've all been there! 🤝
+Find out in the ➡️ [[Advanced]] Section
 
 ## Next up 👉 [[Preparations]]
