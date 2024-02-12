@@ -16,6 +16,5 @@ This section lays out the essential hardware components of a successful stream.
  - **Monitor**: This item is _OPTIONAL_ as the commentators are positioned court side and have no need to review the playback. So for the sake of simplicity let's simply ditch it! 🖥️
 
 ### The Hardware 📟
-
-**ATEM Mini Pro**
-![Image of ATEM Mini Pro](https://www.google.com/url?sa=i&url=https%3A%2F%2Fmusiccitycanada.com%2Fproducts%2Fblackmagic-design-atem-mini-pro-hdmi-live-stream-switcher&psig=AOvVaw2FpNERy2DzMGkGtwe1VbZZ&ust=1707790555348000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCPj54d3dpIQDFQAAAAAdAAAAABAL)
+###ATEM Mini Pro
+![Image of ATEM Mini Pro](https://musiccitycanada.com/cdn/shop/products/6a9cdede372228f85bb59ae1f5e8151a_620x.jpg?v=1704216447)
