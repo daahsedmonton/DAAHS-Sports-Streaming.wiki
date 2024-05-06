@@ -60,3 +60,27 @@ While most of the equipment just described earlier is permanently deployed in th
 After setting up, your set-up should look roughly like this:
 
 ![Simple diagram of unified setup](https://github.com/WatrGG/Portfolio/blob/main/DiagramGYM.png)
+
+***
+## The Panasonic AW-RP60 Control Panel 📹
+This panel serves as the main interface to capture all of the action 
+For our purposes, let's only look at the joy-stick and zoom rocker!
+
+### The Joystick 🕹️
+
+The joy-stick works like any regular one you might find. Simply move it up or down to tilt the cameras, or left and right to pan them! ↕️ ↔️
+
+Here are a couple of tips when operating the control stick:
+1. Don't pan or tilt the camera too fast, no one wants motion sickness 🤮
+2. Keep the center of the play always towards the trailing end of the frame, get all of the action to come 😎
+
+### The Zoom Rocker 🔍
+
+The zoom rocker helps you when you are trying to have a closer look at the play! Simply rock it forward to zoom in and rock it back to zoom out! 
+
+The same tips apply here too! 
+1. Don't pan or tilt while zooming at the same time, no one wants motion sickness 🤮
+2. If you are a beginner, don't focus on zooming as much, doing both at the same time can be very difficult 😓
+
+Hey! Look at that, you are now a pro! 🕶️
+Now simply follow the stream setup steps here
