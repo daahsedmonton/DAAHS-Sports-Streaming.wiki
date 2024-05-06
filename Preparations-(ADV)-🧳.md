@@ -59,3 +59,4 @@ While most of the equipment just described earlier is permanently deployed in th
 
 After setting up, your set-up should look roughly like this:
 
+![Simple diagram of unified setup](https://github.com/WatrGG/Portfolio/blob/main/DiagramGYM.png)
