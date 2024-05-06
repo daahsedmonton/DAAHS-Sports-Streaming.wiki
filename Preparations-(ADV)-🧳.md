@@ -83,4 +83,4 @@ The same tips apply here too!
 2. If you are a beginner, don't focus on zooming as much, doing both at the same time can be very difficult 😓
 
 Hey! Look at that, you are now a pro! 🕶️
-Now simply follow the stream setup steps here:
+Now simply follow the stream setup steps here: [[4. Streaming Setup]]
